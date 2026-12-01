@@ -1,0 +1,123 @@
+Order_ID,Order_Date,Customer,Product,Category,Region,Quantity,Unit_Price,Discount,Sales,Cost,Profit,Payment_Mode
+ORD1001,2025-05-12,Customer_18,Laptop,Electronics,West,6,55000.0,0.1,297000.0,252000,45000.0,UPI
+ORD1002,2025-06-07,Customer_40,Desk,Furniture,East,2,12000.0,0.0,24000.0,17000,7000.0,Cash
+ORD1003,2025-02-08,Customer_34,Desk,Furniture,South,6,12000.0,0.1,64800.0,51000,13800.0,Debit Card
+ORD1004,2025-08-23,Customer_26,Headphones,Accessories,South,2,2500.0,0.15,4250.0,2400,1850.0,Cash
+ORD1005,2025-03-10,Customer_04,Office Chair,Furniture,East,4,8500.0,0.05,32300.0,24000,8300.0,Cash
+ORD1006,2025-03-25,Customer_26,Laptop,Electronics,North,7,55000.0,0.15,327250.0,294000,33250.0,Cash
+ORD1007,2025-10-19,Customer_18,Desk,Furniture,West,3,12000.0,0.0,36000.0,25500,10500.0,Debit Card
+ORD1008,2025-04-20,,Notebook,Stationery,South,6,80.0,0.0,480.0,210,270.0,UPI
+ORD1009,2025-07-24,Customer_37,Office Chair,Furniture,East,2,8500.0,0.1,15300.0,12000,3300.0,Credit Card
+ORD1010,2025-09-29,Customer_15,Pen Pack,Stationery,North,3,120.0,0.05,342.0,150,192.0,Credit Card
+ORD1011,2025-02-08,Customer_28,Notebook,Stationery,South,2,80.0,0.05,152.0,70,82.0,Credit Card
+ORD1012,2025-10-10,Customer_18,Mobile,Electronics,North,4,22000.0,0.1,79200.0,64000,15200.0,Cash
+ORD1013,2025-04-04,Customer_31,Desk,Furniture,West,5,12000.0,0.0,60000.0,42500,17500.0,Credit Card
+ORD1014,2025-09-27,Customer_12,Notebook,Stationery,North,6,80.0,0.05,456.0,210,246.0,Debit Card
+ORD1015,2025-03-01,Customer_33,Desk,Furniture,North,1,12000.0,0.15,10200.0,8500,1700.0,Cash
+ORD1016,2025-05-22,Customer_29,Notebook,Stationery,South,6,80.0,0.1,432.0,210,222.0,Cash
+ORD1017,2025-06-20,Customer_02,Office Chair,Furniture,North,4,8500.0,0.1,30600.0,24000,6600.0,UPI
+ORD1018,2025-07-16,Customer_19,Laptop,Electronics,West,4,55000.0,0.1,198000.0,168000,30000.0,Debit Card
+ORD1019,2025-07-10,Customer_23,Laptop,Electronics,,6,55000.0,0.1,297000.0,252000,45000.0,UPI
+ORD1020,2025-06-30,Customer_02,Office Chair,Furniture,South,6,8500.0,0.05,48450.0,36000,12450.0,Credit Card
+ORD1021,2025-05-03,Customer_40,Pen Pack,Stationery,West,2,120.0,0.05,228.0,100,128.0,UPI
+ORD1022,2025-09-14,Customer_12,Mobile,Electronics,West,6,22000.0,0.0,132000.0,96000,36000.0,Credit Card
+ORD1023,2025-06-17,Customer_21,Keyboard,Accessories,West,5,1800.0,0.0,9000.0,4500,4500.0,Cash
+ORD1024,2025-05-06,Customer_33,Desk,Furniture,South,3,12000.0,0.05,34200.0,25500,8700.0,UPI
+ORD1025,2025-01-28,Customer_31,Headphones,Accessories,East,1,2500.0,0.0,2500.0,1200,1300.0,Debit Card
+ORD1026,2025-09-28,Customer_21,Keyboard,Accessories,West,6,1800.0,0.0,10800.0,5400,5400.0,UPI
+ORD1027,2025-05-14,Customer_07,Keyboard,Accessories,South,5,1800.0,0.05,8550.0,4500,4050.0,UPI
+ORD1028,2025-07-02,Customer_15,Headphones,Accessories,West,5,2500.0,0.1,11250.0,6000,5250.0,UPI
+ORD1029,2025-10-16,Customer_15,Headphones,Accessories,West,1,2500.0,0.05,2375.0,1200,1175.0,Credit Card
+ORD1030,2025-08-18,Customer_39,Desk,Furniture,South,4,12000.0,0.05,45600.0,34000,11600.0,Cash
+ORD1031,2025-05-15,Customer_30,Headphones,Accessories,South,6,2500.0,0.15,12750.0,7200,5550.0,UPI
+ORD1032,2025-02-08,Customer_19,Laptop,Electronics,East,4,55000.0,0.15,187000.0,168000,19000.0,UPI
+ORD1033,2025-06-23,Customer_22,Desk,Furniture,North,3,12000.0,0.15,30600.0,25500,5100.0,Credit Card
+ORD1034,2025-05-28,Customer_29,Notebook,Stationery,East,1,80.0,0.15,68.0,35,33.0,Credit Card
+ORD1035,2025-06-25,Customer_04,Headphones,Accessories,East,5,2500.0,0.0,12500.0,6000,6500.0,Debit Card
+ORD1036,2025-08-25,Customer_02,Laptop,Electronics,North,6,55000.0,0.05,313500.0,252000,61500.0,Credit Card
+ORD1037,2025-02-13,Customer_28,Mobile,Electronics,North,3,22000.0,0.1,59400.0,48000,11400.0,UPI
+ORD1038,2025-03-31,Customer_38,Office Chair,Furniture,West,6,8500.0,0.0,51000.0,36000,15000.0,Debit Card
+ORD1039,2025-06-27,Customer_12,Keyboard,Accessories,North,3,1800.0,0.1,4860.0,2700,2160.0,UPI
+ORD1040,2025-05-21,,Pen Pack,Stationery,North,3,120.0,0.05,342.0,150,192.0,UPI
+ORD1041,2025-05-28,Customer_18,Headphones,Accessories,West,4,2500.0,0.1,9000.0,4800,4200.0,UPI
+ORD1042,2025-08-31,Customer_11,Office Chair,Furniture,West,4,8500.0,0.05,32300.0,24000,8300.0,Credit Card
+ORD1043,2025-05-12,Customer_12,Office Chair,Furniture,North,4,8500.0,0.15,28900.0,24000,4900.0,Credit Card
+ORD1044,2025-06-12,Customer_06,Notebook,Stationery,South,1,80.0,0.15,68.0,35,33.0,Debit Card
+ORD1045,2025-07-21,Customer_05,Headphones,Accessories,South,1,2500.0,0.1,2250.0,1200,1050.0,UPI
+ORD1046,2025-10-09,Customer_31,Desk,Furniture,South,6,12000.0,0.1,64800.0,51000,13800.0,UPI
+ORD1047,2025-03-11,Customer_10,Office Chair,Furniture,North,7,8500.0,0.15,50575.0,42000,8575.0,UPI
+ORD1048,2025-04-03,Customer_34,Office Chair,Furniture,South,4,8500.0,0.05,32300.0,24000,8300.0,Cash
+ORD1049,2025-10-13,Customer_26,Pen Pack,Stationery,South,3,120.0,0.0,360.0,150,210.0,Debit Card
+ORD1050,2025-10-25,Customer_38,Office Chair,Furniture,North,7,8500.0,0.05,56525.0,42000,14525.0,UPI
+ORD1051,2025-05-11,Customer_39,Office Chair,Furniture,West,1,8500.0,0.05,8075.0,6000,2075.0,UPI
+ORD1052,2025-09-11,Customer_36,Pen Pack,Stationery,North,1,120.0,0.1,108.0,50,58.0,Cash
+ORD1053,2025-04-05,Customer_01,Laptop,Electronics,West,4,55000.0,0.05,209000.0,168000,41000.0,Credit Card
+ORD1054,2025-09-23,Customer_04,Desk,Furniture,East,3,12000.0,0.05,34200.0,25500,8700.0,Debit Card
+ORD1055,2025-10-09,Customer_38,Keyboard,Accessories,North,2,1800.0,0.0,3600.0,1800,1800.0,UPI
+ORD1056,2025-09-25,Customer_07,Laptop,Electronics,East,1,55000.0,,46750.0,42000,4750.0,UPI
+ORD1057,2025-09-20,Customer_02,Headphones,Accessories,North,5,2500.0,0.1,11250.0,6000,5250.0,Credit Card
+ORD1058,2025-04-07,Customer_39,Headphones,Accessories,South,7,2500.0,0.15,14875.0,8400,6475.0,Debit Card
+ORD1059,2025-01-05,Customer_07,Keyboard,Accessories,North,2,1800.0,0.15,3060.0,1800,1260.0,Credit Card
+ORD1060,2025-10-18,Customer_05,Mobile,Electronics,South,1,22000.0,0.1,19800.0,16000,3800.0,Debit Card
+ORD1061,2025-06-24,Customer_17,Pen Pack,Stationery,North,5,120.0,0.15,510.0,250,260.0,Cash
+ORD1062,2025-01-26,Customer_30,Notebook,Stationery,West,1,80.0,0.1,72.0,35,37.0,UPI
+ORD1063,2025-10-06,Customer_04,Keyboard,Accessories,South,1,1800.0,0.1,1620.0,900,720.0,Cash
+ORD1064,2025-06-02,Customer_27,Headphones,Accessories,South,1,2500.0,0.05,2375.0,1200,1175.0,Cash
+ORD1065,2025-10-05,Customer_20,Office Chair,Furniture,North,3,8500.0,0.15,21675.0,18000,3675.0,Debit Card
+ORD1066,2025-09-10,Customer_05,Office Chair,Furniture,East,2,8500.0,0.1,15300.0,12000,3300.0,UPI
+ORD1067,2025-10-17,Customer_07,Desk,Furniture,East,3,12000.0,0.0,36000.0,25500,10500.0,UPI
+ORD1068,2025-05-10,Customer_19,Pen Pack,Stationery,East,6,120.0,0.15,612.0,300,312.0,Cash
+ORD1069,2025-02-02,Customer_12,Notebook,Stationery,West,1,80.0,0.1,72.0,35,37.0,Credit Card
+ORD1070,2025-04-11,Customer_22,Notebook,Stationery,West,4,80.0,0.0,320.0,140,180.0,Debit Card
+ORD1071,2025-06-30,Customer_12,Pen Pack,Stationery,South,7,120.0,0.15,714.0,350,364.0,UPI
+ORD1072,2025-02-04,Customer_27,Headphones,Accessories,West,7,2500.0,0.05,16625.0,8400,8225.0,Cash
+ORD1073,2025-03-16,Customer_11,Headphones,Accessories,North,4,2500.0,0.1,9000.0,4800,4200.0,Cash
+ORD1074,2025-10-15,Customer_05,Desk,Furniture,West,6,12000.0,0.15,61200.0,51000,10200.0,UPI
+ORD1075,2025-02-13,Customer_08,Keyboard,Accessories,West,5,1800.0,0.05,8550.0,4500,4050.0,Credit Card
+ORD1076,2025-10-02,Customer_37,Headphones,Accessories,East,7,2500.0,0.0,17500.0,8400,9100.0,UPI
+ORD1077,2025-02-16,Customer_19,Mobile,Electronics,North,2,22000.0,0.1,39600.0,32000,7600.0,Debit Card
+ORD1078,2025-02-28,Customer_07,Laptop,Electronics,West,5,55000.0,0.0,275000.0,210000,65000.0,UPI
+ORD1079,2025-07-24,Customer_33,Keyboard,Accessories,South,5,1800.0,0.1,8100.0,4500,3600.0,Cash
+ORD1080,2025-08-09,Customer_36,Headphones,Accessories,West,7,2500.0,0.1,15750.0,8400,7350.0,Cash
+ORD1081,2025-02-24,Customer_36,Office Chair,Furniture,North,1,8500.0,0.05,8075.0,6000,2075.0,UPI
+ORD1082,2025-10-12,Customer_17,Mobile,Electronics,South,5,22000.0,0.1,99000.0,80000,19000.0,UPI
+ORD1083,2025-06-07,Customer_36,Laptop,Electronics,North,3,55000.0,0.15,140250.0,126000,14250.0,UPI
+ORD1084,2025-05-02,Customer_37,Notebook,Stationery,East,1,80.0,0.0,80.0,35,45.0,UPI
+ORD1085,2025-09-28,Customer_10,Notebook,Stationery,West,6,80.0,0.15,408.0,210,198.0,Credit Card
+ORD1086,2025-07-08,Customer_26,Notebook,Stationery,East,5,80.0,0.15,340.0,175,165.0,Cash
+ORD1087,2025-06-10,Customer_13,Desk,Furniture,East,1,12000.0,0.15,10200.0,8500,1700.0,Cash
+ORD1088,2025-08-24,Customer_16,Notebook,Stationery,East,6,80.0,0.05,456.0,210,246.0,Debit Card
+ORD1089,2025-02-11,Customer_18,Mobile,Electronics,South,2,22000.0,0.0,44000.0,32000,12000.0,
+ORD1090,2025-04-12,Customer_15,Keyboard,Accessories,East,5,1800.0,0.0,9000.0,4500,4500.0,Credit Card
+ORD1091,2025-04-24,Customer_08,Desk,Furniture,East,3,12000.0,0.05,34200.0,25500,8700.0,UPI
+ORD1092,2025-07-21,Customer_37,Headphones,Accessories,West,6,2500.0,0.15,12750.0,7200,5550.0,Credit Card
+ORD1093,2025-06-10,Customer_39,Notebook,Stationery,West,3,80.0,0.05,228.0,105,123.0,Credit Card
+ORD1094,2025-06-15,Customer_22,Desk,Furniture,West,2,12000.0,0.15,20400.0,17000,3400.0,Debit Card
+ORD1095,2025-08-09,Customer_02,Laptop,Electronics,North,3,55000.0,0.0,165000.0,126000,39000.0,Debit Card
+ORD1096,2025-10-03,Customer_06,Desk,Furniture,West,4,12000.0,0.15,40800.0,34000,6800.0,Debit Card
+ORD1097,2025-08-06,Customer_24,Desk,Furniture,North,1,12000.0,0.1,10800.0,8500,2300.0,Debit Card
+ORD1098,2025-10-15,Customer_39,Pen Pack,Stationery,North,6,120.0,0.0,720.0,300,420.0,Cash
+ORD1099,2025-08-23,Customer_40,Keyboard,Accessories,West,5,1800.0,0.05,8550.0,4500,4050.0,Cash
+ORD1100,2025-08-05,Customer_24,Pen Pack,Stationery,North,1,120.0,0.05,114.0,50,64.0,UPI
+ORD1101,2025-02-21,Customer_06,Office Chair,Furniture,East,5,8500.0,0.0,42500.0,30000,12500.0,UPI
+ORD1102,2025-07-23,Customer_21,Office Chair,Furniture,East,4,8500.0,0.05,32300.0,24000,8300.0,Cash
+ORD1103,2025-05-28,Customer_10,Pen Pack,Stationery,East,6,120.0,0.1,648.0,300,348.0,UPI
+ORD1104,2025-08-24,Customer_05,Pen Pack,Stationery,East,6,120.0,0.0,720.0,300,420.0,UPI
+ORD1105,2025-05-06,Customer_37,Keyboard,Accessories,West,5,1800.0,0.1,8100.0,4500,3600.0,UPI
+ORD1106,2025-08-10,Customer_36,Desk,Furniture,West,6,12000.0,0.05,68400.0,51000,17400.0,Cash
+ORD1107,2025-04-20,Customer_22,Desk,Furniture,South,2,12000.0,0.15,20400.0,17000,3400.0,Credit Card
+ORD1108,2025-01-26,Customer_38,Mobile,Electronics,East,7,22000.0,0.0,154000.0,112000,42000.0,Credit Card
+ORD1109,2025-08-07,Customer_08,Desk,Furniture,East,3,12000.0,0.0,36000.0,25500,10500.0,Cash
+ORD1110,2025-07-03,Customer_20,Pen Pack,Stationery,North,3,120.0,0.15,306.0,150,156.0,Credit Card
+ORD1111,2025-08-04,Customer_34,Desk,Furniture,West,7,12000.0,0.0,84000.0,59500,24500.0,Credit Card
+ORD1112,2025-09-21,Customer_26,Laptop,Electronics,North,2,55000.0,0.15,93500.0,84000,9500.0,UPI
+ORD1113,2025-07-25,Customer_22,Keyboard,Accessories,North,5,1800.0,0.0,9000.0,4500,4500.0,UPI
+ORD1114,2025-05-10,Customer_12,Keyboard,Accessories,West,6,1800.0,0.15,9180.0,5400,3780.0,Credit Card
+ORD1115,2025-04-01,Customer_21,Headphones,Accessories,West,4,2500.0,0.0,10000.0,4800,5200.0,Debit Card
+ORD1116,2025-04-28,Customer_40,Notebook,Stationery,North,4,80.0,0.0,320.0,140,180.0,Cash
+ORD1117,2025-09-09,Customer_02,Desk,Furniture,North,2,12000.0,0.15,20400.0,17000,3400.0,Debit Card
+ORD1118,2025-02-10,Customer_27,Pen Pack,Stationery,East,1,120.0,0.1,108.0,50,58.0,UPI
+ORD1119,2025-01-09,Customer_10,Desk,Furniture,North,7,12000.0,0.15,71400.0,59500,11900.0,Credit Card
+ORD1120,2025-08-31,Customer_08,Mobile,Electronics,North,6,22000.0,0.15,112200.0,96000,16200.0,Cash
+ORD1013,2025-04-04,Customer_31,Desk,Furniture,West,5,12000.0,0.0,60000.0,42500,17500.0,Credit Card
+ORD1065,2025-10-05,Customer_20,Office Chair,Furniture,North,3,8500.0,0.15,21675.0,18000,3675.0,Debit Card
